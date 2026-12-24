@@ -58,7 +58,7 @@ Everything the AI produces passes through server-side limits (allowed values, ca
 - The stat formulas are mirrored on the phone, the server and the database, while an automated check fails if the copies ever disagree.
 - Every database change is a new numbered step that leaves earlier history untouched, rehearsed locally first and built to check itself when it is applied.
 - Safety is built in through reporting and blocking, moderation of reported words and pictures, age gates on adult features, and published privacy, child-safety and account-deletion pages.
-- Terra is built with Claude Code under a written specification and process, with automated guards and an independent review at every phase.
+- Terra is built under a written specification and process, with automated guards and an independent review at every phase.
 
 ## Where it stands (December 2026)
 
